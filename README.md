@@ -2,6 +2,8 @@
 
 Panduan Rust berbahasa Indonesia untuk yang belum pernah memprogram. Mulainya dari memasang Rust, dan di bab terakhir pembaca membuat aplikasi daftar tugas yang jalan di terminal.
 
+**[Baca panduannya](https://joneyuangga.github.io/rust-101/)**
+
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gambar/depan-gelap.png">
@@ -13,8 +15,9 @@ Isinya 19 bab, 31 latihan, 20 kuis, dan 13 animasi pendek. Ke-108 contoh kodenya
 
 ## Cara membaca
 
-1. Klik **Code**, pilih **Download ZIP**, lalu ekstrak.
-2. Buka `index.html` di browser.
+Buka <https://joneyuangga.github.io/rust-101/> di browser, di komputer atau HP.
+
+Untuk membaca tanpa internet, klik **Code**, pilih **Download ZIP**, ekstrak, lalu buka `index.html`. Tombol **Jalankan** tetap perlu internet.
 
 Kalau animasinya tidak muncul, jalankan `python3 -m http.server 8731` dari folder ini, lalu buka <http://localhost:8731>.
 
