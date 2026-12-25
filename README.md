@@ -1,39 +1,61 @@
 # Belajar Rust dari nol
 
-Panduan Rust berbahasa Indonesia untuk yang belum pernah memprogram. Ada 19 bab, dari memasang Rust sampai membuat aplikasi daftar tugas di terminal.
+Panduan Rust berbahasa Indonesia untuk yang belum pernah memprogram. Mulainya dari memasang Rust, dan di bab terakhir pembaca membuat aplikasi daftar tugas yang jalan di terminal.
 
-Ditulis oleh Experiment One.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="gambar/depan-gelap.png">
+  <img src="gambar/depan-terang.png" alt="Halaman depan panduan dengan peraga kepemilikan data">
+</picture>
 
-## Membaca panduannya
+Isinya 19 bab, 31 latihan, 20 kuis, dan 13 animasi pendek. Ke-108 contoh kodenya diuji dengan Rust 1.100.1, dan hasil serta pesan error di halaman diambil langsung dari compiler.
 
-Buka `index.html` di browser. Kalau animasinya tidak muncul, jalankan server lokal dari folder ini:
+## Cara membaca
 
-```sh
-python3 -m http.server 8731
-```
+1. Klik **Code**, pilih **Download ZIP**, lalu ekstrak.
+2. Buka `index.html` di browser.
 
-Lalu buka <http://localhost:8731>.
+Kalau animasinya tidak muncul, jalankan `python3 -m http.server 8731` dari folder ini, lalu buka <http://localhost:8731>.
 
-## Isi folder
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="gambar/bab-gelap.png">
+  <img src="gambar/bab-terang.png" alt="Bab 2 dengan daftar bab, contoh kode, dan hasilnya">
+</picture>
 
-| Berkas | Isi |
+Tombol **Jalankan** membuka contoh kode di Rust Playground, jadi kodenya bisa diubah dan dicoba tanpa memasang apa pun. Bab yang sudah selesai bisa ditandai, dan catatannya tersimpan di browser.
+
+## Daftar bab
+
+| Bagian | Isi |
 | --- | --- |
-| `index.html` | Halaman jadi, dibuat oleh `build.py` |
-| `materi-1.md`, `materi-2.md` | Naskah semua bab |
-| `template.html` | Tampilan dan interaksi halaman |
-| `build.py` | Menguji contoh kode, lalu menyusun `index.html` |
-| `video/` | 13 animasi pendek dan gambar sampulnya |
-| `animasi/` | Kode sumber animasi (Remotion), tanpa proyek Remotion-nya |
-| `proyek/daftar_tugas/` | Proyek akhir dari Bab 19 |
+| Mulai | Program dan terminal, memasang Rust (Bab 1) |
+| Dasar | Variabel, fungsi, percabangan dan perulangan, proyek tebak angka (Bab 2-5) |
+| Inti Rust | Ownership, borrowing, struct, enum dan `match`, proyek kalkulator (Bab 6-9) |
+| Program sungguhan | Koleksi, menangani kesalahan, proyek buku kontak, modul, tes (Bab 10-13) |
+| Lanjutan | Generic dan trait, lifetime, iterator, smart pointer, thread (Bab 14-18) |
+| Berkarya | Proyek daftar tugas (Bab 19), membaca pesan error, contekan, glosarium |
 
-## Mengubah isi
+## Mengubah isinya
 
-Edit naskah atau template, lalu jalankan:
+Naskahnya ada di `materi-1.md` dan `materi-2.md`, tampilannya di `template.html`. Setelah mengubah salah satunya, jalankan:
 
 ```sh
 python3 build.py
 ```
 
-Perlu Python 3 dan Rust, termasuk `cargo` dan `clippy`. Skrip ini menjalankan semua contoh Rust di naskah dan mengambil hasil serta pesan error langsung dari compiler. Kalau ada contoh yang bermasalah, `index.html` tidak diperbarui.
+Skrip ini menguji semua contoh Rust, lalu menyusun ulang `index.html`. Kalau ada contoh yang bermasalah, `index.html` dibiarkan seperti semula. Yang diperlukan: Python 3 dan Rust, termasuk `cargo` dan `clippy`.
 
-Hasil terakhir dibuat dengan Rust 1.100.1, edisi 2024.
+| Folder | Isi |
+| --- | --- |
+| `video/` | Animasi dan gambar sampulnya |
+| `animasi/` | Kode sumber animasi untuk Remotion, tanpa berkas proyeknya |
+| `proyek/daftar_tugas/` | Proyek akhir dari Bab 19 |
+| `gambar/` | Gambar untuk README ini |
+
+## Penulis
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="gambar/logo-gelap.svg">
+  <img src="gambar/logo-terang.svg" alt="Logo Experiment One" width="50">
+</picture>
+
+Experiment One
