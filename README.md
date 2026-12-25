@@ -2,10 +2,12 @@
 
 Panduan Rust berbahasa Indonesia untuk yang belum pernah memprogram. Mulainya dari memasang Rust, dan di bab terakhir pembaca membuat aplikasi daftar tugas yang jalan di terminal.
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gambar/depan-gelap.png">
   <img src="gambar/depan-terang.png" alt="Halaman depan panduan dengan peraga kepemilikan data">
 </picture>
+</p>
 
 Isinya 19 bab, 31 latihan, 20 kuis, dan 13 animasi pendek. Ke-108 contoh kodenya diuji dengan Rust 1.100.1, dan hasil serta pesan error di halaman diambil langsung dari compiler.
 
@@ -16,10 +18,12 @@ Isinya 19 bab, 31 latihan, 20 kuis, dan 13 animasi pendek. Ke-108 contoh kodenya
 
 Kalau animasinya tidak muncul, jalankan `python3 -m http.server 8731` dari folder ini, lalu buka <http://localhost:8731>.
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gambar/bab-gelap.png">
   <img src="gambar/bab-terang.png" alt="Bab 2 dengan daftar bab, contoh kode, dan hasilnya">
 </picture>
+</p>
 
 Tombol **Jalankan** membuka contoh kode di Rust Playground, jadi kodenya bisa diubah dan dicoba tanpa memasang apa pun. Bab yang sudah selesai bisa ditandai, dan catatannya tersimpan di browser.
 
@@ -53,9 +57,11 @@ Skrip ini menguji semua contoh Rust, lalu menyusun ulang `index.html`. Kalau ada
 
 ## Penulis
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gambar/logo-gelap.svg">
   <img src="gambar/logo-terang.svg" alt="Logo Experiment One" width="50">
 </picture>
+</p>
 
 Experiment One
